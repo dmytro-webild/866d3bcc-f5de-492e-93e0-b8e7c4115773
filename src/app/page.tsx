@@ -65,7 +65,7 @@ export default function LandingPage() {
           handle: "@jelenap",
           testimonial: "Najlepše torte u gradu! Svaki put oduševe ukusom.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/pair-dessert-with-cinnamon-cup-tea_140725-2894.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/pair-dessert-with-cinnamon-cup-tea_140725-2894.jpg?_wi=1",
           imageAlt: "luxury cake photography pastry shop",
         },
         {
@@ -73,7 +73,7 @@ export default function LandingPage() {
           handle: "@markon",
           testimonial: "Kolači su kao iz snova, a usluga vrhunska.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/home-celebration-friends-family-festive-table_169016-3388.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/home-celebration-friends-family-festive-table_169016-3388.jpg?_wi=1",
           imageAlt: "luxury cake photography pastry shop",
         },
         {
@@ -81,7 +81,7 @@ export default function LandingPage() {
           handle: "@anas",
           testimonial: "Svakodnevno navratim po kafu i neki fini dezert.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/tasty-cake-plate-with-flower-marble-surface_114579-21194.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/tasty-cake-plate-with-flower-marble-surface_114579-21194.jpg?_wi=1",
           imageAlt: "luxury cake photography pastry shop",
         },
         {
@@ -89,7 +89,7 @@ export default function LandingPage() {
           handle: "@petarv",
           testimonial: "Kvalitet i svežina su im prioritet, vidi se.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/front-view-baked-fruit-cake-delicious-sliced-with-red-cherries-inside-sugar-powder-inside-round-green-plate-pink_140725-23929.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/front-view-baked-fruit-cake-delicious-sliced-with-red-cherries-inside-sugar-powder-inside-round-green-plate-pink_140725-23929.jpg?_wi=1",
           imageAlt: "luxury cake photography pastry shop",
         },
         {
@@ -97,7 +97,7 @@ export default function LandingPage() {
           handle: "@marijal",
           testimonial: "Personalizovane torte za rođendane su fenomenalne.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/overhead-view-woman-s-hand-holding-delicious-blueberry-round-cake-white-ceramic-plate_23-2148028522.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/overhead-view-woman-s-hand-holding-delicious-blueberry-round-cake-white-ceramic-plate_23-2148028522.jpg?_wi=1",
           imageAlt: "luxury cake photography pastry shop",
         },
       ]}
@@ -111,7 +111,7 @@ export default function LandingPage() {
           href: "#contact",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/pair-dessert-with-cinnamon-cup-tea_140725-2894.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/pair-dessert-with-cinnamon-cup-tea_140725-2894.jpg?_wi=2"
       avatars={[
         {
           src: "http://img.b2bpic.net/free-photo/young-woman-eating-strawberry-cheesecake_158595-687.jpg",
@@ -183,19 +183,19 @@ export default function LandingPage() {
           id: "1",
           name: "Torta Posebna",
           price: "od 3000 RSD",
-          imageSrc: "http://img.b2bpic.net/free-photo/tasty-cake-plate-with-flower-marble-surface_114579-21194.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/tasty-cake-plate-with-flower-marble-surface_114579-21194.jpg?_wi=2",
         },
         {
           id: "2",
           name: "Domaći Keksići",
           price: "1200 RSD/kg",
-          imageSrc: "http://img.b2bpic.net/free-photo/front-view-baked-fruit-cake-delicious-sliced-with-red-cherries-inside-sugar-powder-inside-round-green-plate-pink_140725-23929.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/front-view-baked-fruit-cake-delicious-sliced-with-red-cherries-inside-sugar-powder-inside-round-green-plate-pink_140725-23929.jpg?_wi=2",
         },
         {
           id: "3",
           name: "Moderni Mus Desert",
           price: "350 RSD",
-          imageSrc: "http://img.b2bpic.net/free-photo/overhead-view-woman-s-hand-holding-delicious-blueberry-round-cake-white-ceramic-plate_23-2148028522.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/overhead-view-woman-s-hand-holding-delicious-blueberry-round-cake-white-ceramic-plate_23-2148028522.jpg?_wi=2",
         },
         {
           id: "4",
@@ -249,7 +249,7 @@ export default function LandingPage() {
         },
       ]}
       mediaAnimation="slide-up"
-      imageSrc="http://img.b2bpic.net/free-photo/home-celebration-friends-family-festive-table_169016-3388.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/home-celebration-friends-family-festive-table_169016-3388.jpg?_wi=2"
     />
   </div>
 
