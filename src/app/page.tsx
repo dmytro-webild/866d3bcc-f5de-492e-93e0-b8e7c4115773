@@ -46,14 +46,14 @@ export default function LandingPage() {
             title="Uživajte u savršenstvu ukusa"
             description="Ručna izrada torti i kolača od najkvalitetnijih sastojaka."
             testimonials={[
-              { name: "Jelena P.", handle: "@jelenap", testimonial: "Najlepše torte u gradu! Svaki put oduševe ukusom.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/pair-dessert-with-cinnamon-cup-tea_140725-2894.jpg", imageAlt: "luxury cake photography pastry shop" },
-              { name: "Marko N.", handle: "@markon", testimonial: "Kolači su kao iz snova, a usluga vrhunska.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/home-celebration-friends-family-festive-table_169016-3388.jpg", imageAlt: "luxury cake photography pastry shop" },
-              { name: "Ana S.", handle: "@anas", testimonial: "Svakodnevno navratim po kafu i neki fini dezert.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/tasty-cake-plate-with-flower-marble-surface_114579-21194.jpg", imageAlt: "luxury cake photography pastry shop" },
-              { name: "Petar V.", handle: "@petarv", testimonial: "Kvalitet i svežina su im prioritet, vidi se.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/front-view-baked-fruit-cake-delicious-sliced-with-red-cherries-inside-sugar-powder-inside-round-green-plate-pink_140725-23929.jpg", imageAlt: "luxury cake photography pastry shop" },
-              { name: "Marija L.", handle: "@marijal", testimonial: "Personalizovane torte za rođendane su fenomenalne.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/overhead-view-woman-s-hand-holding-delicious-blueberry-round-cake-white-ceramic-plate_23-2148028522.jpg", imageAlt: "luxury cake photography pastry shop" },
+              { name: "Jelena P.", handle: "@jelenap", testimonial: "Najlepše torte u gradu! Svaki put oduševe ukusom.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/pair-dessert-with-cinnamon-cup-tea_140725-2894.jpg?_wi=1", imageAlt: "luxury cake photography pastry shop" },
+              { name: "Marko N.", handle: "@markon", testimonial: "Kolači su kao iz snova, a usluga vrhunska.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/home-celebration-friends-family-festive-table_169016-3388.jpg?_wi=1", imageAlt: "luxury cake photography pastry shop" },
+              { name: "Ana S.", handle: "@anas", testimonial: "Svakodnevno navratim po kafu i neki fini dezert.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/tasty-cake-plate-with-flower-marble-surface_114579-21194.jpg?_wi=1", imageAlt: "luxury cake photography pastry shop" },
+              { name: "Petar V.", handle: "@petarv", testimonial: "Kvalitet i svežina su im prioritet, vidi se.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/front-view-baked-fruit-cake-delicious-sliced-with-red-cherries-inside-sugar-powder-inside-round-green-plate-pink_140725-23929.jpg?_wi=1", imageAlt: "luxury cake photography pastry shop" },
+              { name: "Marija L.", handle: "@marijal", testimonial: "Personalizovane torte za rođendane su fenomenalne.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/overhead-view-woman-s-hand-holding-delicious-blueberry-round-cake-white-ceramic-plate_23-2148028522.jpg?_wi=1", imageAlt: "luxury cake photography pastry shop" },
             ]}
             buttons={[{ text: "Pogledaj ponudu", href: "#products" }, { text: "Kontakt", href: "#contact" }]}
-            imageSrc="http://img.b2bpic.net/free-photo/pair-dessert-with-cinnamon-cup-tea_140725-2894.jpg"
+            imageSrc="http://img.b2bpic.net/free-photo/pair-dessert-with-cinnamon-cup-tea_140725-2894.jpg?_wi=2"
             avatars={[
               { src: "http://img.b2bpic.net/free-photo/young-woman-eating-strawberry-cheesecake_158595-687.jpg", alt: "Customer profile 1" },
               { src: "http://img.b2bpic.net/free-photo/curly-girl-with-beatiful-smile-keeping-cup-coffee-looking-camera_7502-9179.jpg", alt: "Customer profile 2" },
@@ -88,9 +88,9 @@ export default function LandingPage() {
             gridVariant="two-columns-alternating-heights"
             useInvertedBackground={false}
             products={[
-              { id: "1", name: "Torta Posebna", price: "od 3000 RSD", imageSrc: "http://img.b2bpic.net/free-photo/tasty-cake-plate-with-flower-marble-surface_114579-21194.jpg" },
-              { id: "2", name: "Domaći Keksići", price: "1200 RSD/kg", imageSrc: "http://img.b2bpic.net/free-photo/front-view-baked-fruit-cake-delicious-sliced-with-red-cherries-inside-sugar-powder-inside-round-green-plate-pink_140725-23929.jpg" },
-              { id: "3", name: "Moderni Mus Desert", price: "350 RSD", imageSrc: "http://img.b2bpic.net/free-photo/overhead-view-woman-s-hand-holding-delicious-blueberry-round-cake-white-ceramic-plate_23-2148028522.jpg" },
+              { id: "1", name: "Torta Posebna", price: "od 3000 RSD", imageSrc: "http://img.b2bpic.net/free-photo/tasty-cake-plate-with-flower-marble-surface_114579-21194.jpg?_wi=2" },
+              { id: "2", name: "Domaći Keksići", price: "1200 RSD/kg", imageSrc: "http://img.b2bpic.net/free-photo/front-view-baked-fruit-cake-delicious-sliced-with-red-cherries-inside-sugar-powder-inside-round-green-plate-pink_140725-23929.jpg?_wi=2" },
+              { id: "3", name: "Moderni Mus Desert", price: "350 RSD", imageSrc: "http://img.b2bpic.net/free-photo/overhead-view-woman-s-hand-holding-delicious-blueberry-round-cake-white-ceramic-plate_23-2148028522.jpg?_wi=2" },
               { id: "4", name: "Premium Kafa", price: "200 RSD", imageSrc: "http://img.b2bpic.net/free-photo/assorted-biscuits-coffee-white-background-high-quality-photo_114579-22952.jpg" },
               { id: "5", name: "Slatki Paketi", price: "od 1500 RSD", imageSrc: "http://img.b2bpic.net/free-photo/front-close-view-delicious-sandwich-cookies-tied-yummy-dark-blue-desk-cake_140725-27479.jpg" },
               { id: "6", name: "Voćni Kolač", price: "280 RSD", imageSrc: "http://img.b2bpic.net/free-photo/piece-chocolate-truffle-cake-isolated-white-background_123827-19962.jpg" },
@@ -112,7 +112,7 @@ export default function LandingPage() {
               { id: "4", title: "Personalizovane torte", content: "Izrađujemo torte po vašoj želji za sve važne datume." },
             ]}
             mediaAnimation="slide-up"
-            imageSrc="http://img.b2bpic.net/free-photo/home-celebration-friends-family-festive-table_169016-3388.jpg"
+            imageSrc="http://img.b2bpic.net/free-photo/home-celebration-friends-family-festive-table_169016-3388.jpg?_wi=2"
           />
         </div>
 
